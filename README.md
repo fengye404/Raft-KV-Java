@@ -1,3 +1,5 @@
+
+
 # Raft-KV-Java
 
 灵感来自于 MIT6.824，使用 Java 编写的 Raft 协议的 KV 玩具。通过 Vert.x 构建了全异步模型。
@@ -60,4 +62,4 @@ java -jar server-1.0.jar -r true -c ./config.json
 # -c 参数表示 json 配置文件的路径，默认为 ./config.json
 ```
 
-
+在仓库根目录启动 client：`java -jar client/target/client-1.0.jar`。
